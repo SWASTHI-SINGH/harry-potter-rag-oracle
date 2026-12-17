@@ -1,0 +1,29 @@
+{
+  "project": "Harry Potter RAG Pipeline",
+  "pdf_files": [
+    "Harry_Potter_and_the_Sorcerers_Stone.pdf",
+    "Harry_Potter_and_the_Chamber_of_Secrets.pdf",
+    "Harry_Potter_and_the_Prisoner_of_Askaben.pdf",
+    "Harry_Potter_and_the_Goblet_of_Fire.pdf",
+    "Harry_Potter_and_the_Order_of_the_Phoenix.pdf",
+    "Harry_Potter_and_the_Half_Blood_Prince.pdf",
+    "Harry_Potter_and_the_Deathly_Hallows.pdf"
+  ],
+  "total_chunks": 7079,
+  "chunk_size": 1200,
+  "chunk_overlap": 200,
+  "embedding_model": "all-mpnet-base-v2",
+  "embedding_dim": 768,
+  "vector_store": "NumPy (.npz, exact cosine similarity)",
+  "docs_indexed": 7079,
+  "llm_model": "gemini-3.5-flash-lite",
+  "books_included": [
+    "HP1: Sorcerer's Stone",
+    "HP2: Chamber of Secrets",
+    "HP3: Prisoner of Azkaban",
+    "HP4: Goblet of Fire",
+    "HP5: Order of the Phoenix",
+    "HP6: Half-Blood Prince",
+    "HP7: Deathly Hallows"
+  ]
+}
